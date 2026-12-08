@@ -1,0 +1,5 @@
+flowchart TD
+    S0["Shopper selects a variant"] --> S1
+    S1["Server rechecks coupon and stock"] --> S2
+    S2["Commit order and reserve or decrement stock per channel"] --> S3
+    S3["Fulfil, cancel or reconcile by state"]

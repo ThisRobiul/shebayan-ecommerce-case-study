@@ -1,0 +1,9 @@
+stateDiagram-v2
+    [*] --> Cart
+    Cart --> Pending
+    Pending --> Confirmed
+    Confirmed --> Packed
+    Packed --> Shipped
+    Shipped --> Delivered
+    Pending --> Cancelled
+    Pending --> Expired

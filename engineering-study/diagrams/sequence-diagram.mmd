@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor U as Shopper
+    participant A as Checkout and fulfilment
+    participant S as Order and reservation store
+    U->>A: POST /v1/orders
+    A->>S: Check scope, key and current state
+    alt First valid write
+        S-->>A: Commit and return PENDING
+    else Same key and payload
+        S-->>A: Return recorded result
+    else Version or payload conflict
+        S-->>A: Reject update
+    end
+    A-->>U: Record, replay or conflict

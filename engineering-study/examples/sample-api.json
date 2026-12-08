@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/v1/orders",
+  "request": {
+    "variant": "A5-NOTEBOOK",
+    "quantity": 1,
+    "coupon": "STUDIO10"
+  },
+  "response": {
+    "id": "synthetic-101",
+    "state": "PENDING",
+    "version": 1
+  },
+  "example": "synthetic"
+}

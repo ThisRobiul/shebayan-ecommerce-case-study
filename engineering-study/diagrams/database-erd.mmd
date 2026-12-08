@@ -1,0 +1,30 @@
+erDiagram
+    CUSTOMER_ORDER ||--o{ ORDER_LINE : relates_to
+    CUSTOMER_ORDER ||--o{ STOCK_RESERVATION : relates_to
+    CUSTOMER_ORDER ||--o{ PAYMENT_EVENT : relates_to
+    CUSTOMER_ORDER {
+        uuid id PK
+        string customer_id
+        string status
+        int total_paisa
+    }
+    ORDER_LINE {
+        uuid id PK
+        string order_id
+        string variant_id
+        int quantity
+        int quoted_paisa
+    }
+    STOCK_RESERVATION {
+        uuid id PK
+        string order_id
+        string variant_id
+        int quantity
+        string expires_at
+    }
+    PAYMENT_EVENT {
+        uuid id PK
+        string order_id
+        string gateway_event_id
+        int amount_paisa
+    }

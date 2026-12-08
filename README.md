@@ -37,3 +37,7 @@ The application uses Python WSGI, a versioned JSON API, SQLite, HTML, CSS and Ja
 একটি নোটবুক ব্যাগে নিন, ডেলিভারি জেলা হিসেবে **Dhaka** লিখুন এবং **STUDIO10** কুপন দিন। নমুনা অর্ডারের রসিদ পাওয়ার পর একই ব্রাউজারে অ্যাডমিন প্যানেল খুলুন। সেখানে অর্ডার নিশ্চিত করা, ডেলিভারির ধাপ এগিয়ে নেওয়া এবং মজুতের পরিবর্তন দেখা যায়। ডেমোতে ব্যক্তিগত নাম, ফোন বা ঠিকানা দেওয়ার প্রয়োজন নেই।
 
 **Project scope.** This release demonstrates a single store and a COD workflow. Online gateway payments, courier integrations and multi-store management are outside the demonstrated release.
+
+## Engineering case study
+
+[Technical design, workflows, API contracts and acceptance scenarios](engineering-study/README.md) · [Public portfolio page](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-ecommerce-case-study/)
