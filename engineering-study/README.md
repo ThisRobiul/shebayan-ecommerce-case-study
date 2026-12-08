@@ -57,6 +57,8 @@ The live Studio Edit storefront and linked public README were inspected. The REA
 
 ## Technical documentation
 
+[Payment, fulfilment and refund workflows](docs/commerce-lifecycles.md)
+
 [Overview](docs/overview.md) · [Problem Statement](docs/problem-statement.md) · [Requirements](docs/requirements.md) · [System Architecture](docs/system-architecture.md) · [Database Design](docs/database-design.md) · [Api Design](docs/api-design.md) · [Ui Ux Design](docs/ui-ux-design.md) · [User Roles](docs/user-roles.md) · [Workflows](docs/workflows.md) · [Security](docs/security.md) · [Testing](docs/testing.md) · [Deployment](docs/deployment.md) · [Technical Decisions](docs/technical-decisions.md) · [Roadmap](docs/roadmap.md) · [Limitations](docs/limitations.md)
 
 ## Portfolio and examples

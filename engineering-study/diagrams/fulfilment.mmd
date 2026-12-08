@@ -1,0 +1,8 @@
+flowchart TD
+    A["Confirmed order"] --> B["Allocate picking list"]
+    B --> C["Pack authorized quantities"]
+    C --> D["Dispatch with reference"]
+    D --> E["Record delivery outcome"]
+    E --> F{"COD order?"}
+    F -->|Yes| G["Record simulated collection"]
+    F -->|No| H["Keep payment status independent"]

@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor S as Shopper
+    participant O as Order service
+    participant G as Payment provider
+    participant L as Payment and order store
+    S->>O: Confirm server-priced basket
+    O->>L: Hold inventory and store expected amount and currency
+    O->>G: Create checkout session for pending order
+    G-->>S: Hosted checkout
+    G->>O: Signed payment notification
+    O->>G: Confirm the provider transaction server-side
+    O->>L: Deduplicate and atomically record payment
+    L-->>O: Return recorded result
+    O-->>S: Show confirmed order from authoritative store

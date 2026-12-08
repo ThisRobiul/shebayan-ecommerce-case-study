@@ -1,0 +1,15 @@
+sequenceDiagram
+    actor R as Return operator
+    participant O as Order service
+    participant G as Payment provider
+    participant L as Return and inventory store
+    R->>O: Request eligible return with line and quantity
+    O->>L: Record return decision and eligible refund ceiling
+    alt Online payment
+        O->>G: Request refund with stable key
+        G-->>O: Confirm refund outcome
+    else COD
+        O->>L: Record approved manual refund outcome
+    end
+    O->>L: Post refund and approved stock disposition
+    O-->>R: Return status and reconciliation reference
